@@ -4,6 +4,15 @@ Kode dan data untuk penelitian peramalan penghimpunan zakat bulanan BAZNAS RI. P
 
 Penulis: Kunti Najma Jalia, Hidayatus Sibyan, Muhammad Fuat Asnawi (Teknik Informatika, Universitas Sains Al-Qur'an).
 
+## Publikasi
+
+Sudah terbit di JIPI (Jurnal Ilmiah Penelitian dan Pembelajaran Informatika), terakreditasi SINTA 3, Vol. 11 No. 4 (2026):
+
+Jalia, K. N., Sibyan, H., & Asnawi, M. F. *Zakat Collection Forecasting with Hijri Calendar-Based Temporal Modeling and Event-Driven Representation*.
+
+- Artikel: https://jurnal.stkippgritulungagung.ac.id/index.php/jipi/article/view/10417
+- DOI: https://doi.org/10.29100/jipi.v11i4.10417
+
 ## Isi
 
 | File | Keterangan |
