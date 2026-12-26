@@ -18,6 +18,7 @@ Terbit di JIPI (Jurnal Ilmiah Penelitian dan Pembelajaran Informatika), terakred
 |---|---|
 | `Modelling.ipynb` | EDA, uji stasioneritas, rekayasa fitur, cross-validation, evaluasi holdout, dan peramalan 12 bulan |
 | `ablasi.ipynb` | Studi ablasi, pembanding XGBoost, dan uji Wilcoxon |
+| `diagnostik.ipynb` | VIF dan diagnostik residual |
 | `data_zakat.xlsx` | Data penghimpunan zakat bulanan |
 
 ## Data
@@ -80,6 +81,11 @@ Pada cross-validation, MAPE model usulan lebih tinggi daripada kedua pembanding.
 
 Perbaikan terbesar datang dari Two-Stage. Selisih dengan dan tanpa PSO kecil dan tidak signifikan (Wilcoxon p = 0,6152). Pada XGBoost, penambahan Two-Stage signifikan (p = 0,0322); pada SVR-PSO p = 0,0967.
 
+### Diagnostik
+
+- VIF ketujuh fitur di bawah 10 (tertinggi 6,78 pada `rolling_mean_3`).
+- Residual data uji: Shapiro-Wilk p = 0,619, dan ACF lag 1 sampai 8 berada dalam batas 95%.
+
 ## Menjalankan
 
 ```bash
@@ -89,7 +95,7 @@ pip install numpy pandas matplotlib seaborn scipy scikit-learn statsmodels pyswa
 jupyter notebook
 ```
 
-Jalankan `Modelling.ipynb` lebih dulu, lalu `ablasi.ipynb`. `Modelling.ipynb` menghasilkan `cv_summary.csv`, `cv_fold_details.csv`, `holdout_results.csv`, dan `forecast_12months.csv`. `ablasi.ipynb` memakai nilai C, ε, dan γ yang ditulis langsung di sel konfigurasi.
+Jalankan `Modelling.ipynb` lebih dulu, lalu `ablasi.ipynb`. `diagnostik.ipynb` berdiri sendiri. `Modelling.ipynb` menghasilkan `cv_summary.csv`, `cv_fold_details.csv`, `holdout_results.csv`, dan `forecast_12months.csv`. `ablasi.ipynb` memakai nilai C, ε, dan γ yang ditulis langsung di sel konfigurasi.
 
 Versi pustaka tidak dikunci, jadi angka hasil bisa berbeda dari output yang tersimpan.
 
